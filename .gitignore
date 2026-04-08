@@ -1,0 +1,13 @@
+.DS_Store
+*.swp
+*.xcuserstate
+
+/Claude.html
+/build
+/DerivedData
+
+xcuserdata/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+

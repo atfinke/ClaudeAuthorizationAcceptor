@@ -1,0 +1,10 @@
+{
+    "extension_name": {
+        "message": "Claude Authorization Acceptor",
+        "description": "The display name for the extension."
+    },
+    "extension_description": {
+        "message": "Automatically approves trusted Claude OAuth authorization prompts for Claude Code sign-in.",
+        "description": "Description of what the extension does."
+    }
+}
